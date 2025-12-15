@@ -1,4 +1,4 @@
-export const BASE_API_URL = "https://www.themealdb.com/api/json/v1/1";
+export const BASE_API_URL = process.env.BASE_API_URL;
 export const DAYS = [
   "Monday",
   "Tuesday",
