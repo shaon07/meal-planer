@@ -1,4 +1,4 @@
-export const BASE_API_URL = process.env.BASE_API_URL;
+export const BASE_API_URL = import.meta.env.VITE_BASE_API_URL;
 export const DAYS = [
   "Monday",
   "Tuesday",
